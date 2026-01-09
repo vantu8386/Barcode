@@ -37,7 +37,7 @@
             <div style="width: 85%;">
               <input type="text" id="barcode-input" placeholder="VD: 123456789012" oninput="handleInput()" />
             </div>
-           
+
             <!-- <button onclick="deleteOneChar()" id="generate-btn" style="background-color: #dc3545;">←</button> -->
 
             <button onclick="deleteOneChar()" class="button-82-pushable" role="button">
@@ -82,7 +82,7 @@
           <div class="flex-number">
             <button class="button-30" onclick="appendNumber(',')">,</button>
             <button class="button-30" onclick="appendNumber('0')">0</button>
-            <button class="button-30">°_°</button>
+            <button class="button-30">😘</button>
           </div>
         </div>
       </div>
@@ -148,21 +148,31 @@
       </div>
 
       <!-- Modal -->
-      <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
-        aria-labelledby="staticBackdropLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-scrollable" >
-          <div class="modal-content" style="background-color: white;">
-            <div class="modal-header">
-              <h1 class="modal-title fs-5" id="staticBackdropLabel">Danh sách mã vạch</h1>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body" style="max-height: 200px; overflow-y: auto;">
-              <!-- ✅ Đây là nơi sẽ render mã vạch -->
-              <div id="barcode-list"></div> 
-            </div>
-          </div>
-        </div>
+     <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Danh sách mã vạch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
       </div>
+
+      <!-- BODY CHỈ CHỨA BARCODE -->
+      <div class="modal-body" style="max-height: 250px; overflow-y: auto;">
+        <div id="barcode-single" style="text-align:center;"></div>
+      </div>
+
+      <!-- FOOTER LUÔN DÍNH DƯỚI -->
+      <div class="modal-footer">
+        <button onclick="nextBarcode()" class="button-29 w-100">
+          Đổi mã tiếp theo
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
 
 
     </div>
